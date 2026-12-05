@@ -462,7 +462,8 @@ adb shell su -c 'cat /data/local/tmp/tango_service.log | tail -20'
 │   ├── build.md           详细构建步骤
 │   ├── issues.md          已知问题与排查证据
 │   ├── journey.md         技术实现记录（八道关卡）
-│   └── security.md        安全模型
+│   ├── security.md        安全模型
+│   └── android16-sdk-guid.md   Android 16 上第三方 SDK 拿不到设备标识的修复
 ├── module/                 Magisk 模块脚本（不含二进制）
 │   ├── module.prop
 │   ├── post-fs-data.sh     设 ABI 属性
